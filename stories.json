@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "petName": "Charlie",
+    "type": "Dog",
+    "adoptedBy": "The Williams Family",
+    "image": "https://images.unsplash.com/photo-1552053831-71594a27632d?w=600&h=400&fit=crop",
+    "story": "Charlie was found as a stray puppy, malnourished and scared. After three months of care at our shelter, he was adopted by the Williams family. Now he spends his days playing in the backyard with their kids. Charlie has truly found his forever home.",
+    "date": "January 2026"
+  },
+  {
+    "id": 2,
+    "petName": "Bella",
+    "type": "Cat",
+    "adoptedBy": "Sarah M.",
+    "image": "https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=600&h=400&fit=crop",
+    "story": "Bella was surrendered by her previous owner and spent months at the shelter. Sarah visited every weekend until Bella finally warmed up. Today, Bella sleeps on Sarah's bed and greets her at the door every evening. They are inseparable.",
+    "date": "February 2026"
+  },
+  {
+    "id": 3,
+    "petName": "Max",
+    "type": "Dog",
+    "adoptedBy": "David K.",
+    "image": "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=600&h=400&fit=crop",
+    "story": "Max was a senior dog that many overlooked. David saw something special in him. Now Max enjoys leisurely walks, sunbathing on the porch, and all the treats he can get. Senior pets deserve love too.",
+    "date": "March 2026"
+  },
+  {
+    "id": 4,
+    "petName": "Mochi",
+    "type": "Rabbit",
+    "adoptedBy": "Emily R.",
+    "image": "https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=600&h=400&fit=crop",
+    "story": "Mochi the rabbit was rescued from a hoarding situation. With patience and care, she became a loving companion. Emily says Mochi has taught her the meaning of unconditional love.",
+    "date": "April 2026"
+  }
+]

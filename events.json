@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Spring Adoption Drive",
+    "date": "March 15-16, 2026",
+    "location": "City Community Park",
+    "description": "Meet dozens of lovable pets looking for their forever homes. Special adoption fees apply. Free pet care kits for new adopters.",
+    "type": "Adoption Drive",
+    "image": "https://i.pinimg.com/736x/1b/29/76/1b2976620503df9adce672dc03118413.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Free Vaccination Camp",
+    "date": "April 5, 2026",
+    "location": "FurEver Care Main Center",
+    "description": "Free core vaccinations for cats and dogs. First come, first served. Bring your pet's medical records if available.",
+    "type": "Vaccination",
+    "image": "https://i.pinimg.com/736x/35/c6/2f/35c62f13325035cc50312fc622a0ea63.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Responsible Pet Ownership Workshop",
+    "date": "April 20, 2026",
+    "location": "Online (Zoom)",
+    "description": "Learn about proper nutrition, grooming, training, and healthcare for your pets. Free registration.",
+    "type": "Workshop",
+    "image": "https://i.pinimg.com/736x/58/1e/87/581e87912f864f8b8fb32aa8144c71fb.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Summer Pet Fair",
+    "date": "June 10-11, 2026",
+    "location": "Downtown Exhibition Center",
+    "description": "Annual pet fair with vendors, pet contests, grooming demonstrations, and adoption booths. Fun for the whole family!",
+    "type": "Fair",
+    "image": "https://i.pinimg.com/736x/1b/29/76/1b2976620503df9adce672dc03118413.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Microchipping Event",
+    "date": "May 12, 2026",
+    "location": "Paws & Claws Shelter",
+    "description": "Low-cost microchipping for pets. Help reunite lost pets with their families. No appointment needed.",
+    "type": "Health",
+    "image": "https://i.pinimg.com/736x/35/c6/2f/35c62f13325035cc50312fc622a0ea63.jpg"
+  }
+]

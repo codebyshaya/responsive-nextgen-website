@@ -1,0 +1,72 @@
+[
+  {
+    "id": "MC-2026-001",
+    "petName": "Rocky",
+    "species": "Dog",
+    "breed": "Labrador Retriever",
+    "age": "5 years",
+    "owner": "John D.",
+    "diagnosis": "Hip Dysplasia (Bilateral)",
+    "treatment": "Prescribed anti-inflammatory medication, joint supplements, weight management plan, and physiotherapy sessions.",
+    "status": "Ongoing",
+    "date": "January 15, 2026",
+    "veterinarian": "Dr. James Cooper",
+    "image": "https://i.pinimg.com/736x/a7/19/b0/a719b092cccc7adac7f4a8716d223f73.jpg"
+  },
+  {
+    "id": "MC-2026-002",
+    "petName": "Mittens",
+    "species": "Cat",
+    "breed": "Persian",
+    "age": "3 years",
+    "owner": "Alice W.",
+    "diagnosis": "Feline Lower Urinary Tract Disease (FLUTD)",
+    "treatment": "Urinary diet change, increased water intake, stress reduction, and medication for pain management.",
+    "status": "Resolved",
+    "date": "February 3, 2026",
+    "veterinarian": "Dr. Sarah Mitchell",
+    "image": "https://i.pinimg.com/736x/97/48/a6/9748a6f9b0ae06f6899f7f98433d2d44.jpg"
+  },
+  {
+    "id": "MC-2026-003",
+    "petName": "Buddy",
+    "species": "Dog",
+    "breed": "German Shepherd",
+    "age": "7 years",
+    "owner": "Mark T.",
+    "diagnosis": "Allergic Dermatitis",
+    "treatment": "Allergy testing, hypoallergenic diet, medicated shampoo, and antihistamine therapy.",
+    "status": "Resolved",
+    "date": "February 20, 2026",
+    "veterinarian": "Dr. Lisa Park",
+    "image": "https://i.pinimg.com/736x/72/91/77/7291770dea1095b014a6eceefaf6b8ac.jpg"
+  },
+  {
+    "id": "MC-2026-004",
+    "petName": "Cleo",
+    "species": "Cat",
+    "breed": "Siamese",
+    "age": "2 years",
+    "owner": "Priya S.",
+    "diagnosis": "Upper Respiratory Infection",
+    "treatment": "Antibiotics, supportive care, hydration therapy, and nebulization treatments.",
+    "status": "Resolved",
+    "date": "March 5, 2026",
+    "veterinarian": "Dr. Sarah Mitchell",
+    "image": "https://i.pinimg.com/736x/a7/19/b0/a719b092cccc7adac7f4a8716d223f73.jpg"
+  },
+  {
+    "id": "MC-2026-005",
+    "petName": "Max",
+    "species": "Dog",
+    "breed": "Beagle",
+    "age": "4 years",
+    "owner": "Nina K.",
+    "diagnosis": "Gastric Dilatation-Volvulus (Bloat)",
+    "treatment": "Emergency surgery to decompress and reposition the stomach. Post-operative monitoring and dietary modifications.",
+    "status": "Recovered",
+    "date": "March 12, 2026",
+    "veterinarian": "Dr. James Cooper",
+    "image": "https://i.pinimg.com/736x/97/48/a6/9748a6f9b0ae06f6899f7f98433d2d44.jpg"
+  }
+]

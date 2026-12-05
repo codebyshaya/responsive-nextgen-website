@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pet Owner Portal — FurEver Care</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/pet-owner.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+</head>
+<body>
+  <div class="nav-overlay"></div>
+
+  <div class="ticker">
+    <div class="ticker-content">
+      <span>FurEver Care — Pet Owner Portal</span>
+      <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg> <span id="ticker-location">Location loading...</span></span>
+      <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> <span id="live-clock">--</span></span>
+      <span>Welcome, <span class="user-name-display">Friend</span>!</span>
+    </div>
+  </div>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="../index.html" class="navbar-brand">
+        <svg class="logo-icon" width="34" height="34" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="url(#logo-g)"/><path d="M12 14c0-2.2 1.8-4 4-4s4 1.8 4 4-1.8 4-4 4-4-1.8-4-4zm8 0c0-2.2 1.8-4 4-4s4 1.8 4 4-1.8 4-4 4-4-1.8-4-4zM14 22c0-2.2 1.8-4 4-4s4 1.8 4 4-1.8 4-4 4-4-1.8-4-4z" fill="#fff" fill-opacity=".9"/><defs><linearGradient id="logo-g" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#E88AAE"/><stop offset="1" stop-color="#FF6B8A"/></linearGradient></defs></svg>
+        <div class="brand-text">Fur<span>Ever</span> Care</div>
+      </a>
+      <div class="navbar-nav">
+        <a href="../index.html">Home</a>
+        <a href="pet-owner.html" class="active">My Pets</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="feedback.html">Feedback</a>
+      </div>
+      <div class="navbar-cta">
+        <div class="navbar-user">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span class="user-name user-name-display"></span>
+        </div>
+        <div class="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="po-hero">
+    <img class="po-hero-bg" src="https://i.pinimg.com/736x/8d/83/46/8d8346fe2f9d8c4309772e1a2dbc7be5.jpg" alt="Happy pomeranian" data-pin="1">
+    <div class="po-hero-overlay"></div>
+    <div class="container po-hero-content">
+      <h1>Welcome, <span class="user-name-display">Pet Owner</span></h1>
+      <p>Your complete pet care dashboard — manage profiles, explore guides, and find the best products.</p>
+    </div>
+  </section>
+
+  <!-- Pet Profile -->
+  <section id="pet-profile" class="portal-section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Pet Profile</h2>
+        <div class="decorative-line"></div>
+        <p>Create your pet's profile to personalize your experience</p>
+      </div>
+      <div id="pet-welcome">
+        <div class="feedback-form-wrapper">
+          <form id="pet-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="pet-name">Pet Name *</label>
+                <input type="text" id="pet-name" name="petName" placeholder="e.g. Max" required>
+              </div>
+              <div class="form-group">
+                <label for="species">Species *</label>
+                <select id="species" name="species" required>
+                  <option value="">Select species</option>
+                  <option value="Dog">Dog</option>
+                  <option value="Cat">Cat</option>
+                  <option value="Rabbit">Rabbit</option>
+                  <option value="Bird">Bird</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="breed">Breed</label>
+                <input type="text" id="breed" name="breed" placeholder="e.g. Golden Retriever">
+              </div>
+              <div class="form-group">
+                <label for="age">Age</label>
+                <input type="text" id="age" name="age" placeholder="e.g. 3 years">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="vaccination">Vaccination Information</label>
+              <textarea id="vaccination" name="vaccination" placeholder="e.g. Rabies: Jan 2026, DHPP: Feb 2026"></textarea>
+            </div>
+            <div class="form-group">
+              <label for="otherInfo">Other Information</label>
+              <textarea id="otherInfo" name="otherInfo" placeholder="Allergies, special needs, favorite activities..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">Save Pet Profile</button>
+          </form>
+        </div>
+      </div>
+      <div id="pet-profile-display" style="display:none;"></div>
+    </div>
+  </section>
+
+  <!-- Feeding Guide -->
+  <section id="feeding-guide" class="portal-section po-alt-bg">
+    <div class="container">
+      <div class="section-title">
+        <h2>Feeding Guide</h2>
+        <div class="decorative-line"></div>
+        <p>Essential nutrition information for your beloved pets</p>
+      </div>
+      <div class="po-card-grid-3">
+        <div class="po-content-card fade-in">
+          <div class="po-content-img-wrap"><img class="po-content-img" src="https://i.pinimg.com/736x/ba/d5/0b/bad50b763505eace44f2d7b0ce40626a.jpg" alt="Poodle puppy" data-pin="4" loading="lazy"></div>
+          <div class="po-content-body">
+            <span class="po-badge po-badge-rose">2-12 Months</span>
+            <h3>Puppies</h3>
+            <ul class="po-checklist">
+              <li>Feed 3-4 times daily with puppy-specific kibble</li>
+              <li>High protein content (22-32%) for growth</li>
+              <li>Include DHA for brain development</li>
+              <li>Fresh water available at all times</li>
+              <li>Avoid table scraps and toxic foods</li>
+            </ul>
+          </div>
+        </div>
+        <div class="po-content-card fade-in">
+          <div class="po-content-img-wrap"><img class="po-content-img" src="https://i.pinimg.com/736x/a9/1f/d2/a91fd2f69e3ab21afb69a6c6529cbb70.jpg" alt="Siberian husky" data-pin="9" loading="lazy"></div>
+          <div class="po-content-body">
+            <span class="po-badge po-badge-blue">1-7 Years</span>
+            <h3>Adult Dogs</h3>
+            <ul class="po-checklist">
+              <li>Feed 2 times daily on a consistent schedule</li>
+              <li>Balanced nutrition with 18-25% protein</li>
+              <li>Monitor portion sizes to prevent obesity</li>
+              <li>Include fiber for digestive health</li>
+              <li>Limit treats to 10% of daily calories</li>
+            </ul>
+          </div>
+        </div>
+        <div class="po-content-card fade-in">
+          <div class="po-content-img-wrap"><img class="po-content-img" src="https://i.pinimg.com/736x/46/7b/4f/467b4fad36fe65ad9fd92b3586c87093.jpg" alt="Three cute cats" data-pin="14" loading="lazy"></div>
+          <div class="po-content-body">
+            <span class="po-badge po-badge-green">All Ages</span>
+            <h3>Cats</h3>
+            <ul class="po-checklist">
+              <li>Feed 2-3 times daily with cat-specific food</li>
+              <li>High animal protein content (30%+)</li>
+              <li>Taurine supplement is essential</li>
+              <li>Wet food helps with hydration</li>
+              <li>Avoid milk — most cats are lactose intolerant</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Grooming Videos -->
+  <section id="grooming-videos" class="portal-section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Grooming Guides</h2>
+        <div class="decorative-line"></div>
+        <p>Learn professional grooming techniques for your pets</p>
+      </div>
+      <div class="po-card-grid-3">
+        <div class="po-video-card fade-in">
+          <div class="po-video-embed">
+            <iframe src="https://www.youtube.com/embed/dLJFKnCHSOU" title="Brushing" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="po-video-info">
+            <h4>Brushing Techniques</h4>
+            <p>Learn proper brushing methods for different coat types.</p>
+          </div>
+        </div>
+        <div class="po-video-card fade-in">
+          <div class="po-video-embed">
+            <iframe src="https://www.youtube.com/embed/ynyF0E80B9Y" title="Bathing" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="po-video-info">
+            <h4>Bathing Basics</h4>
+            <p>Step-by-step guide to bathing your pet at home.</p>
+          </div>
+        </div>
+        <div class="po-video-card fade-in">
+          <div class="po-video-embed">
+            <iframe src="https://www.youtube.com/embed/S6CVHqZqIcE" title="Trimming" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="po-video-info">
+            <h4>Trimming & Nail Care</h4>
+            <p>Safe trimming techniques and nail care essentials.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Health Tips -->
+  <section id="health-tips" class="portal-section po-alt-bg">
+    <div class="container">
+      <div class="section-title">
+        <h2>Health Tips</h2>
+        <div class="decorative-line"></div>
+        <p>Keep your pets healthy with these essential tips</p>
+      </div>
+      <div class="po-card-grid-3">
+        <div class="po-tip-card fade-in">
+          <div class="po-tip-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a5 5 0 015 5c0 3-2 5-5 8-3-3-5-5-5-8a5 5 0 015-5z"/><path d="M9 18h6"/></svg>
+          </div>
+          <h4>Oral Care</h4>
+          <p>Brush your pet's teeth 2-3 times per week. Use pet-safe toothpaste only. Dental treats help prevent periodontal disease.</p>
+        </div>
+        <div class="po-tip-card fade-in">
+          <div class="po-tip-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18"/><path d="M8 7l4-4 4 4"/><circle cx="12" cy="14" r="4"/></svg>
+          </div>
+          <h4>Weight Management</h4>
+          <p>Maintain a healthy weight through portion control and regular exercise. Over 50% of pets are overweight.</p>
+        </div>
+        <div class="po-tip-card fade-in">
+          <div class="po-tip-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h4>Common Conditions</h4>
+          <p>Watch for signs of common issues: excessive scratching, limping, changes in appetite, or lethargy.</p>
+        </div>
+      </div>
+      <div class="po-card-grid-3" style="margin-top:var(--sp-6);">
+        <div class="po-tip-card fade-in">
+          <div class="po-tip-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+          </div>
+          <h4>Exercise & Activity</h4>
+          <p>Dogs need 30-120 minutes of exercise daily depending on breed. Cats need interactive play sessions.</p>
+        </div>
+        <div class="po-tip-card fade-in">
+          <div class="po-tip-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h4>Vaccination Schedule</h4>
+          <p>Keep vaccinations up to date. Core vaccines include rabies, DHPP for dogs, and FVRCP for cats.</p>
+        </div>
+        <div class="po-tip-card fade-in">
+          <div class="po-tip-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3v7a6 6 0 0012 0V3"/><line x1="4" y1="3" x2="20" y2="3"/><path d="M12 17v4"/><path d="M8 21h8"/></svg>
+          </div>
+          <h4>Parasite Prevention</h4>
+          <p>Use year-round flea and tick prevention. Regular deworming is essential for all pets.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Training Tips -->
+  <section id="training-tips" class="portal-section po-alt-bg">
+    <div class="container">
+      <div class="section-title">
+        <h2>Training Tips</h2>
+        <div class="decorative-line"></div>
+        <p>Build a stronger bond through effective training</p>
+      </div>
+      <div class="trn-two-col">
+        <div>
+          <h3 class="trn-heading">Step-by-Step Guide</h3>
+          <div class="trn-item">
+            <div class="trn-num">1</div>
+            <div>
+              <h4>Basic Commands</h4>
+              <p>Start with short 5-10 minute sessions. Use positive reinforcement and reward with treats immediately. Master sit, stay, come, and down before advancing.</p>
+            </div>
+          </div>
+          <div class="trn-item">
+            <div class="trn-num">2</div>
+            <div>
+              <h4>Leash Training</h4>
+              <p>Introduce the leash gradually. Let your dog wear it indoors first, then practice in low-distraction areas. Reward walking calmly beside you.</p>
+            </div>
+          </div>
+          <div class="trn-item">
+            <div class="trn-num">3</div>
+            <div>
+              <h4>Socialization</h4>
+              <p>Expose your pet to different people, animals, environments, and sounds early. The critical window is 3-14 weeks for puppies.</p>
+            </div>
+          </div>
+          <div class="trn-item">
+            <div class="trn-num">4</div>
+            <div>
+              <h4>Crate Training</h4>
+              <p>Make the crate a positive space with treats and comfortable bedding. Start with short periods and gradually increase duration.</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h3 class="trn-heading">Audio Guides</h3>
+          <div class="trn-audio-item">
+            <div class="trn-audio-play">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </div>
+            <div class="trn-audio-text">
+              <h4>Positive Reinforcement Basics</h4>
+              <p>Fundamentals of reward-based training</p>
+            </div>
+            <span class="trn-duration">12:34</span>
+            <audio preload="none"><source src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=" type="audio/wav"></audio>
+          </div>
+          <div class="trn-audio-item">
+            <div class="trn-audio-play">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </div>
+            <div class="trn-audio-text">
+              <h4>Clicker Training for Cats</h4>
+              <p>How to use clicker training with your feline</p>
+            </div>
+            <span class="trn-duration">8:21</span>
+            <audio preload="none"><source src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=" type="audio/wav"></audio>
+          </div>
+          <div class="trn-audio-item">
+            <div class="trn-audio-play">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </div>
+            <div class="trn-audio-text">
+              <h4>Advanced Obedience Training</h4>
+              <p>Take your dog's training to the next level</p>
+            </div>
+            <span class="trn-duration">15:47</span>
+            <audio preload="none"><source src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=" type="audio/wav"></audio>
+          </div>
+          <div class="trn-audio-item">
+            <div class="trn-audio-play">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </div>
+            <div class="trn-audio-text">
+              <h4>Separation Anxiety Solutions</h4>
+              <p>Help your pet feel comfortable when alone</p>
+            </div>
+            <span class="trn-duration">10:05</span>
+            <audio preload="none"><source src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=" type="audio/wav"></audio>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="portal-section po-alt-bg">
+    <div class="container">
+      <div class="section-title">
+        <h2>Pet Products</h2>
+        <div class="decorative-line"></div>
+        <p>Quality products for your furry companions</p>
+      </div>
+      <div class="filter-bar">
+        <input type="text" id="product-search" placeholder="Search products...">
+        <select id="product-category">
+          <option value="">All Categories</option>
+          <option value="Dog/Cat Food">Dog/Cat Food</option>
+          <option value="Toys">Toys</option>
+          <option value="Grooming Essentials">Grooming Essentials</option>
+          <option value="Bedding and Apparel">Bedding and Apparel</option>
+          <option value="Health Supplements">Health Supplements</option>
+        </select>
+        <select id="product-sort">
+          <option value="">Sort By</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="name">Name A-Z</option>
+        </select>
+      </div>
+      <div id="products-grid" class="po-product-grid"></div>
+    </div>
+  </section>
+
+  <!-- Emergency & Vet Help -->
+  <section id="emergency" class="portal-section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Emergency & Vet Help</h2>
+        <div class="decorative-line"></div>
+        <p>Important contacts for pet emergencies</p>
+      </div>
+      <div id="emergency-contacts" class="emg-grid"></div>
+      <div class="emg-guide">
+        <h4>What to Do in a Pet Emergency</h4>
+        <ol class="emg-steps">
+          <li>Stay calm and assess the situation</li>
+          <li>Call the emergency vet line immediately</li>
+          <li>Keep your pet warm and comfortable</li>
+          <li>Do not give human medications</li>
+          <li>Transport safely to the nearest vet clinic</li>
+          <li>Bring any relevant medical records</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><div class="brand-text">Fur<span>Ever</span> Care</div><p>Exceptional pet care through a centralized platform.</p></div>
+        <div class="footer-column"><h4>Quick Links</h4><ul><li><a href="../index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="feedback.html">Feedback</a></li></ul></div>
+        <div class="footer-column"><h4>Portals</h4><ul><li><a href="pet-owner.html">Pet Owner</a></li><li><a href="veterinarian.html">Veterinarian</a></li><li><a href="shelter.html">Animal Shelter</a></li></ul></div>
+        <div class="footer-column"><h4>Contact</h4>
+          <div class="footer-contact-item"><span class="icon">📍</span><span>123 Pawfect Lane, Pet City</span></div>
+          <div class="footer-contact-item"><span class="icon">📧</span><span>info@furevercare.com</span></div>
+          <div class="footer-contact-item"><span class="icon">📞</span><span>+1 (555) 123-4567</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 FurEver Care. All rights reserved.</p></div>
+    </div>
+  </footer>
+<script src="../js/pinterest-images.js"></script>
+<script src="../js/app.js"></script>
+<script src="../js/pet-owner.js"></script>
+</body>
+</html>

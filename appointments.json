@@ -1,0 +1,16 @@
+{
+  "slots": [
+    { "id": 1, "time": "9:00 AM", "status": "available", "veterinarian": "Dr. Sarah Mitchell" },
+    { "id": 2, "time": "9:30 AM", "status": "booked", "veterinarian": "Dr. Sarah Mitchell" },
+    { "id": 3, "time": "10:00 AM", "status": "available", "veterinarian": "Dr. Sarah Mitchell" },
+    { "id": 4, "time": "10:30 AM", "status": "booked", "veterinarian": "Dr. James Cooper" },
+    { "id": 5, "time": "11:00 AM", "status": "available", "veterinarian": "Dr. James Cooper" },
+    { "id": 6, "time": "11:30 AM", "status": "available", "veterinarian": "Dr. Lisa Park" },
+    { "id": 7, "time": "1:00 PM", "status": "booked", "veterinarian": "Dr. Sarah Mitchell" },
+    { "id": 8, "time": "1:30 PM", "status": "available", "veterinarian": "Dr. Sarah Mitchell" },
+    { "id": 9, "time": "2:00 PM", "status": "booked", "veterinarian": "Dr. James Cooper" },
+    { "id": 10, "time": "2:30 PM", "status": "available", "veterinarian": "Dr. Lisa Park" },
+    { "id": 11, "time": "3:00 PM", "status": "available", "veterinarian": "Dr. Lisa Park" },
+    { "id": 12, "time": "3:30 PM", "status": "booked", "veterinarian": "Dr. Sarah Mitchell" }
+  ]
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "POODEE PETS IQ Dog Food",
+    "category": "Dog/Cat Food",
+    "description": "Premium dry dog food with chicken, beef and lamb. Optimal protein and fat levels for adult dogs.",
+    "price": 34.99,
+    "image": "https://i.pinimg.com/736x/89/61/2b/89612bd31d558d5369f06e35511f8532.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Meowly Natural Cat Food",
+    "category": "Dog/Cat Food",
+    "description": "Natural dry cat food with three flavor variants. Bold, nutritious formulas for feline health.",
+    "price": 28.99,
+    "image": "https://i.pinimg.com/736x/65/22/06/65220689254f6e881bf507e5ad124cfb.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Personalized Dog Bone Toy",
+    "category": "Toys",
+    "description": "Custom name squeaky fleece chew toy. Soft, playful bone-shaped plush for puppies and dogs of all sizes.",
+    "price": 12.99,
+    "image": "https://i.pinimg.com/736x/5e/3c/cb/5e3ccb5460a977e70d2eb74b3f168379.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Feather Cat Wand Toy Set",
+    "category": "Toys",
+    "description": "4-piece feather wand toy with elastic steel wire. Bite-resistant interactive teaser for cats.",
+    "price": 8.99,
+    "image": "https://i.pinimg.com/736x/26/f0/ab/26f0aba6a05246c6b66a510d3d387b44.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Self-Cleaning Pet Grooming Brush",
+    "category": "Grooming Essentials",
+    "description": "Stainless steel dense teeth comb with one-button self-cleaning. Easy fur removal for cats and dogs.",
+    "price": 19.99,
+    "image": "https://i.pinimg.com/736x/d4/8b/96/d48b964769fbac8f2b8a904667290b99.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Orthopedic Memory Foam Bed",
+    "category": "Bedding and Apparel",
+    "description": "Waterproof memory foam dog bed with removable cover. Reusable potty pad included, ideal for senior dogs.",
+    "price": 54.99,
+    "image": "https://i.pinimg.com/736x/51/ea/27/51ea270817cc6829ebaeae6966070f3a.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Soft Fluffy Dog Sweater",
+    "category": "Bedding and Apparel",
+    "description": "Handmade plush mink knit sweater for small dogs. Luxury boutique warmth with Italian cast-off cuffs.",
+    "price": 22.99,
+    "image": "https://i.pinimg.com/736x/25/f9/b8/25f9b859ef20b3ea13ed6c82509749b8.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Omega Fish Oil Supplement",
+    "category": "Health Supplements",
+    "description": "Omega-3 rich fish oil for healthy skin, shiny coat, and joint support. Essential fatty acid blend.",
+    "price": 24.99,
+    "image": "https://i.pinimg.com/736x/d1/3d/85/d13d859c33ee8af132a439a3c0ca74f2.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Synbiotic Probiotic Chews",
+    "category": "Health Supplements",
+    "description": "Prebiotic, probiotic and postbiotic chews with chicory root. Supports gut health and balanced flora.",
+    "price": 29.99,
+    "image": "https://i.pinimg.com/736x/bc/5f/f1/bc5ff11daefe938ab01f7bb1281b940a.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Puppy Essentials Starter Kit",
+    "category": "Dog/Cat Food",
+    "description": "Complete first-week bundle including grooming tools, toys, treats, poop bags and training basics.",
+    "price": 45.99,
+    "image": "https://i.pinimg.com/736x/7b/88/75/7b887592153cb146bc20f5dd0e6dae28.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Interactive Rolling Ball Toy",
+    "category": "Toys",
+    "description": "Automatic motion-activated rolling ball with rope for dogs and cats. Durable, smart interactive play.",
+    "price": 14.99,
+    "image": "https://i.pinimg.com/736x/49/5b/2d/495b2dc4259238844b7ad3b068b9a61e.jpg"
+  }
+]

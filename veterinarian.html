@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veterinarian Portal — FurEver Care</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/vet.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+</head>
+<body>
+  <div class="nav-overlay"></div>
+  <div class="ticker">
+    <div class="ticker-content">
+      <span>FurEver Care — Veterinarian Portal</span>
+      <span>Location loading...</span>
+      <span>--</span>
+      <span>Welcome, Dr. Friend!</span>
+    </div>
+  </div>
+  <nav class="navbar">
+    <div class="container">
+      <a href="../index.html" class="navbar-brand"><div class="logo-icon">🐾</div><div class="brand-text">Fur<span>Ever</span> Care</div></a>
+      <div class="navbar-nav"><a href="../index.html">Home</a><a href="veterinarian.html" class="active">Dashboard</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a><a href="feedback.html">Feedback</a></div>
+      <div class="navbar-user"><div class="user-icon">🩺</div><span class="user-name user-name-display"></span></div>
+      <div class="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+
+  <!-- Hero Banner -->
+  <section class="vet-hero">
+    <img class="vet-hero-bg" src="https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?w=1200&h=400&fit=crop" alt="Veterinary clinic">
+    <div class="vet-hero-overlay"></div>
+    <div class="container vet-hero-content">
+      <h1>Welcome, Dr. <span class="user-name-display">Doctor</span>!</h1>
+      <p>Professional veterinary dashboard — manage your profile, view appointments, and review cases.</p>
+    </div>
+  </section>
+
+  <!-- Veterinarian Profile -->
+  <section id="vet-profile" class="portal-section">
+    <div class="container">
+      <div class="vet-section-header">
+        <h2>Veterinarian Profile</h2>
+        <div class="decorative-line"></div>
+        <p>Set up your professional profile and manage your practice</p>
+      </div>
+      <div id="vet-form-wrapper">
+        <div class="vet-profile-card">
+          <div class="vet-profile-left">
+            <div class="vet-profile-avatar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div class="vet-profile-name">Your Profile</div>
+            <div class="vet-profile-spec">Veterinary Professional</div>
+            <div class="vet-profile-stats">
+              <div class="vet-stat">
+                <div class="vet-stat-num">0</div>
+                <div class="vet-stat-label">Cases</div>
+              </div>
+              <div class="vet-stat">
+                <div class="vet-stat-num">0</div>
+                <div class="vet-stat-label">Patients</div>
+              </div>
+            </div>
+          </div>
+          <div class="vet-profile-right">
+            <h3>Professional Information</h3>
+            <form id="vet-form">
+              <div class="vet-form-row">
+                <div class="vet-form-group">
+                  <label for="vet-name">Full Name</label>
+                  <input type="text" id="vet-name" class="vet-form-input" placeholder="e.g. Dr. Sarah Mitchell" required>
+                </div>
+                <div class="vet-form-group">
+                  <label for="specialization">Specialization</label>
+                  <input type="text" id="specialization" class="vet-form-input" placeholder="e.g. General Veterinary Medicine">
+                </div>
+              </div>
+              <div class="vet-form-group">
+                <label for="vet-contact">Contact Information</label>
+                <input type="text" id="vet-contact" class="vet-form-input" placeholder="e.g. +1 (555) 234-5678">
+              </div>
+              <div class="vet-form-actions">
+                <button type="submit" class="btn btn-primary btn-lg">Save Profile</button>
+                <button type="reset" class="btn btn-outline btn-lg">Reset</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div id="vet-profile-display" style="display:none;"></div>
+    </div>
+  </section>
+
+  <!-- Appointment Slots -->
+  <section id="appointments" class="portal-section" style="background:var(--rose-50);">
+    <div class="container">
+      <div class="vet-section-header">
+        <h2>Appointment Slots</h2>
+        <div class="decorative-line"></div>
+        <p>View available and booked appointment times</p>
+      </div>
+      <div class="vet-slots-header">
+        <div class="vet-slots-legend">
+          <div class="vet-legend-item">
+            <div class="vet-legend-dot vet-legend-dot-available"></div>
+            <span>Available</span>
+          </div>
+          <div class="vet-legend-item">
+            <div class="vet-legend-dot vet-legend-dot-booked"></div>
+            <span>Booked</span>
+          </div>
+        </div>
+      </div>
+      <div id="slots-grid" class="vet-slots-grid"></div>
+      <div class="vet-note-banner">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+        <p><strong>Note:</strong> Appointment slots are for display purposes only. Contact the clinic directly to book or modify appointments.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Medical Cases -->
+  <section id="medical-cases-section" class="portal-section">
+    <div class="container">
+      <div class="vet-section-header">
+        <h2>Pet Medical Histories</h2>
+        <div class="decorative-line"></div>
+        <p>Review sample pet medical cases and treatment records</p>
+      </div>
+      <div id="medical-cases" class="grid-2"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><div class="brand-text">Fur<span>Ever</span> Care</div><p>Professional veterinary services and pet care management.</p></div>
+        <div class="footer-column"><h4>Quick Links</h4><ul><li><a href="../index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="feedback.html">Feedback</a></li></ul></div>
+        <div class="footer-column"><h4>Portals</h4><ul><li><a href="pet-owner.html">Pet Owner</a></li><li><a href="veterinarian.html">Veterinarian</a></li><li><a href="shelter.html">Animal Shelter</a></li></ul></div>
+        <div class="footer-column"><h4>Contact</h4>
+          <div class="footer-contact-item"><span class="icon">📍</span><span>123 Pawfect Lane, Pet City</span></div>
+          <div class="footer-contact-item"><span class="icon">📧</span><span>info@furevercare.com</span></div>
+          <div class="footer-contact-item"><span class="icon">📞</span><span>+1 (555) 123-4567</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 FurEver Care. All rights reserved.</p></div>
+    </div>
+  </footer>
+  <script src="../js/app.js"></script>
+  <script src="../js/veterinarian.js"></script>
+</body>
+</html>

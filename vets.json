@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Sarah Mitchell",
+    "specialization": "General Veterinary Medicine",
+    "experience": "12 years",
+    "contact": "+1 (555) 234-5678",
+    "email": "dr.sarah@furevercare.com",
+    "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=400&fit=crop",
+    "bio": "Dr. Sarah Mitchell is a compassionate veterinarian with over 12 years of experience in general veterinary medicine. She specializes in preventive care, nutrition counseling, and chronic disease management for both cats and dogs."
+  },
+  {
+    "id": 2,
+    "name": "Dr. James Cooper",
+    "specialization": "Surgery & Orthopedics",
+    "experience": "15 years",
+    "contact": "+1 (555) 345-6789",
+    "email": "dr.james@furevercare.com",
+    "image": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=400&fit=crop",
+    "bio": "Dr. James Cooper is a board-certified veterinary surgeon specializing in orthopedic and soft tissue surgeries. With 15 years of experience, he has performed over 3,000 successful surgeries."
+  },
+  {
+    "id": 3,
+    "name": "Dr. Lisa Park",
+    "specialization": "Dermatology & Allergy Care",
+    "experience": "8 years",
+    "contact": "+1 (555) 456-7890",
+    "email": "dr.lisa@furevercare.com",
+    "image": "https://images.unsplash.com/photo-1594824476967-48c8b964ac31?w=400&h=400&fit=crop",
+    "bio": "Dr. Lisa Park is a veterinary dermatologist focused on skin conditions, allergies, and ear infections in pets. She uses advanced diagnostic techniques to provide effective treatment plans."
+  }
+]
